@@ -2,6 +2,7 @@ import 'package:airlines/src/internal.dart';
 import 'package:airlines/src/constants.dart';
 import 'package:test/test.dart';
 
+//first commit
 void main() {
   group('Airline Domain Models', () {
     test('Flight should be created with correct properties', () {
